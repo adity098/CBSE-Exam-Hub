@@ -82,3 +82,11 @@ This is a locally runnable source project, not a published hosted service. For p
 The original project source code is licensed under the MIT License. Third-party dependencies retain their own licenses. The MIT License does not apply to CBSE examination documents or third-party content. Link to the official source and review CBSE's terms before operating a public document viewer.
 
 Contributions are welcome: original practice questions, accessibility improvements, and corrections to official source metadata. Clearly distinguish original practice from official board papers, and do not commit downloaded PDFs, archive caches, credentials, or personal information.
+
+## Free GitHub Pages edition
+
+For a fully static public version, enable GitHub Pages using **GitHub Actions** as the publishing source (Settings → Pages → Build and deployment → Source). The included workflow builds and deploys the frontend using the `build:pages` command. Run it manually from Actions if the first automatic deployment ran before Pages was enabled.
+
+The static edition uses the repository's verified JSON metadata and original MCQ bank directly, and uses hash-based routes. The countdown, paper filters, bookmarks, dark mode and timed practice work without a server. It links to the official CBSE ZIP archives. Download a ZIP or PDF from CBSE, then open it in the viewer to choose a set, zoom, navigate, print or save the PDF. Archive extraction takes place locally in the browser; no files are sent to the website. Automatically retrieving official archives through the server remains a feature of the FastAPI edition; public GitHub Pages cannot run that Python service.
+
+To build the Pages edition locally: `cd frontend && npm ci && npm run build:pages`.
