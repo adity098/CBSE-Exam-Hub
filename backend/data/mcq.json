@@ -1,0 +1,634 @@
+{
+  "041": [
+    {
+      "id": "041-1",
+      "chapter": "Real Numbers",
+      "question": "What is the HCF of 84 and 126?",
+      "options": [
+        "14",
+        "21",
+        "42",
+        "63"
+      ],
+      "answer": 2,
+      "explanation": "126 = 84 + 42; 84 = 2 × 42. Therefore HCF = 42."
+    },
+    {
+      "id": "041-2",
+      "chapter": "Polynomials",
+      "question": "If x² − 7x + 12 = 0, what is the sum of the roots?",
+      "options": [
+        "12",
+        "−7",
+        "7",
+        "−12"
+      ],
+      "answer": 2,
+      "explanation": "For ax² + bx + c, sum = −b/a = 7."
+    },
+    {
+      "id": "041-3",
+      "chapter": "Pair of Linear Equations",
+      "question": "Solve x+y=9 and x−y=3.",
+      "options": [
+        "(3,6)",
+        "(6,3)",
+        "(9,3)",
+        "(4,5)"
+      ],
+      "answer": 1,
+      "explanation": "Add equations: 2x=12, so x=6 and y=3."
+    },
+    {
+      "id": "041-4",
+      "chapter": "Quadratic Equations",
+      "question": "How many distinct real roots does x²+4x+4=0 have?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Discriminant = 16−16=0, so there is one repeated real root."
+    },
+    {
+      "id": "041-5",
+      "chapter": "Arithmetic Progressions",
+      "question": "Find the 12th term of 5, 8, 11, …",
+      "options": [
+        "35",
+        "38",
+        "41",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "a₁₂ = 5 + 11 × 3 = 38."
+    },
+    {
+      "id": "041-6",
+      "chapter": "Coordinate Geometry",
+      "question": "Distance between (1,2) and (4,6)?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Distance = √(3²+4²)=5."
+    },
+    {
+      "id": "041-7",
+      "chapter": "Trigonometry",
+      "question": "If sin θ=3/5 for acute θ, what is cos θ?",
+      "options": [
+        "3/5",
+        "4/5",
+        "5/4",
+        "2/5"
+      ],
+      "answer": 1,
+      "explanation": "cos θ = √(1−9/25)=4/5."
+    },
+    {
+      "id": "041-8",
+      "chapter": "Circles",
+      "question": "A radius to the point of contact forms what angle with a tangent?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "The tangent is perpendicular to the radius at the contact point."
+    },
+    {
+      "id": "041-9",
+      "chapter": "Probability",
+      "question": "A fair die is rolled once. Probability of a prime number?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 2,
+      "explanation": "Prime outcomes are 2, 3 and 5: 3/6=1/2."
+    },
+    {
+      "id": "041-10",
+      "chapter": "Statistics",
+      "question": "Median of 3, 5, 8, 9, 12?",
+      "options": [
+        "5",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "The middle (third) value is 8."
+    },
+    {
+      "id": "041-11",
+      "chapter": "Surface Areas and Volumes",
+      "question": "Volume of a cylinder of radius 3 cm and height 4 cm?",
+      "options": [
+        "12π cm³",
+        "24π cm³",
+        "36π cm³",
+        "48π cm³"
+      ],
+      "answer": 2,
+      "explanation": "πr²h = π × 9 × 4 = 36π cm³."
+    },
+    {
+      "id": "041-12",
+      "chapter": "Triangles",
+      "question": "Two similar triangles have corresponding side ratio 2:3. Area ratio?",
+      "options": [
+        "2:3",
+        "4:9",
+        "6:9",
+        "8:27"
+      ],
+      "answer": 1,
+      "explanation": "Area ratio is the square of side ratio: 4:9."
+    }
+  ],
+  "086": [
+    {
+      "id": "086-1",
+      "chapter": "Chemical Reactions",
+      "question": "Which type of reaction is 2Mg + O₂ → 2MgO?",
+      "options": [
+        "Decomposition",
+        "Combination",
+        "Displacement",
+        "Neutralisation"
+      ],
+      "answer": 1,
+      "explanation": "Two reactants combine to form one compound."
+    },
+    {
+      "id": "086-2",
+      "chapter": "Acids, Bases and Salts",
+      "question": "A solution with pH 3 is:",
+      "options": [
+        "Acidic",
+        "Neutral",
+        "Basic",
+        "Always pure water"
+      ],
+      "answer": 0,
+      "explanation": "A pH below 7 indicates acidity."
+    },
+    {
+      "id": "086-3",
+      "chapter": "Metals and Non-metals",
+      "question": "Which metal is liquid at ordinary room temperature?",
+      "options": [
+        "Iron",
+        "Mercury",
+        "Copper",
+        "Aluminium"
+      ],
+      "answer": 1,
+      "explanation": "Mercury has a melting point below ordinary room temperature."
+    },
+    {
+      "id": "086-4",
+      "chapter": "Carbon and its Compounds",
+      "question": "Which bond connects carbon atoms in ethane?",
+      "options": [
+        "Ionic",
+        "Single covalent",
+        "Double covalent",
+        "Triple covalent"
+      ],
+      "answer": 1,
+      "explanation": "Ethane is a saturated hydrocarbon with a single C–C bond."
+    },
+    {
+      "id": "086-5",
+      "chapter": "Life Processes",
+      "question": "Where does most nutrient absorption occur in humans?",
+      "options": [
+        "Stomach",
+        "Oesophagus",
+        "Small intestine",
+        "Large intestine"
+      ],
+      "answer": 2,
+      "explanation": "Villi in the small intestine provide a large absorptive surface."
+    },
+    {
+      "id": "086-6",
+      "chapter": "Control and Coordination",
+      "question": "Which hormone regulates blood glucose by promoting uptake?",
+      "options": [
+        "Insulin",
+        "Adrenaline",
+        "Thyroxine",
+        "Auxin"
+      ],
+      "answer": 0,
+      "explanation": "Insulin helps cells take up glucose from blood."
+    },
+    {
+      "id": "086-7",
+      "chapter": "Heredity",
+      "question": "A heterozygous tall pea plant Tt is crossed with tt. Probability of short offspring?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "The cross yields Tt and tt in equal proportions."
+    },
+    {
+      "id": "086-8",
+      "chapter": "Light",
+      "question": "Which mirror can form a real image of a distant object?",
+      "options": [
+        "Plane",
+        "Convex",
+        "Concave",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "A concave mirror converges parallel rays at its focus."
+    },
+    {
+      "id": "086-9",
+      "chapter": "Electricity",
+      "question": "A 6 Ω resistor carries 2 A. Find voltage.",
+      "options": [
+        "3 V",
+        "8 V",
+        "12 V",
+        "16 V"
+      ],
+      "answer": 2,
+      "explanation": "Ohm’s law V=IR=2×6=12 V."
+    },
+    {
+      "id": "086-10",
+      "chapter": "Magnetic Effects",
+      "question": "What happens to the field strength around a wire when current increases?",
+      "options": [
+        "Decreases",
+        "Increases",
+        "Stays zero",
+        "Changes to electric charge"
+      ],
+      "answer": 1,
+      "explanation": "For fixed distance, magnetic field strength increases with current."
+    },
+    {
+      "id": "086-11",
+      "chapter": "Our Environment",
+      "question": "Which organism is a producer?",
+      "options": [
+        "Grass",
+        "Frog",
+        "Hawk",
+        "Mushroom"
+      ],
+      "answer": 0,
+      "explanation": "Green plants produce food through photosynthesis."
+    },
+    {
+      "id": "086-12",
+      "chapter": "Human Eye",
+      "question": "Myopia is commonly corrected using which lens?",
+      "options": [
+        "Convex",
+        "Concave",
+        "Cylindrical only",
+        "Plane glass"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens diverges light to help focus it on the retina."
+    }
+  ],
+  "184": [
+    {
+      "id": "184-1",
+      "chapter": "Grammar",
+      "question": "Choose the correct form: Neither of the two answers ___ correct.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "Neither is singular in this construction."
+    },
+    {
+      "id": "184-2",
+      "chapter": "Grammar",
+      "question": "Choose the correct reported speech: She said, “I am tired.”",
+      "options": [
+        "She said she was tired.",
+        "She said I was tired.",
+        "She says she tired.",
+        "She said she is tire."
+      ],
+      "answer": 0,
+      "explanation": "Pronoun and tense shift with the past reporting verb."
+    },
+    {
+      "id": "184-3",
+      "chapter": "Grammar",
+      "question": "Choose the modal showing obligation: You ___ submit the form today.",
+      "options": [
+        "might",
+        "must",
+        "could",
+        "would"
+      ],
+      "answer": 1,
+      "explanation": "Must expresses strong obligation."
+    },
+    {
+      "id": "184-4",
+      "chapter": "Grammar",
+      "question": "Fill in: I have lived here ___ 2020.",
+      "options": [
+        "for",
+        "since",
+        "at",
+        "by"
+      ],
+      "answer": 1,
+      "explanation": "Since introduces a starting point in time."
+    },
+    {
+      "id": "184-5",
+      "chapter": "Grammar",
+      "question": "Identify the correct determiner: There is ___ milk left.",
+      "options": [
+        "few",
+        "a few",
+        "many",
+        "a little"
+      ],
+      "answer": 3,
+      "explanation": "Milk is uncountable; a little indicates a small amount."
+    },
+    {
+      "id": "184-6",
+      "chapter": "Reading",
+      "question": "“Although the climb was difficult, Mira continued.” What quality does Mira show?",
+      "options": [
+        "Impatience",
+        "Determination",
+        "Carelessness",
+        "Indifference"
+      ],
+      "answer": 1,
+      "explanation": "She persists despite the difficulty."
+    },
+    {
+      "id": "184-7",
+      "chapter": "Reading",
+      "question": "“The room fell silent as the verdict was read.” What does this suggest?",
+      "options": [
+        "A moment of tension",
+        "A loud celebration",
+        "A routine greeting",
+        "An outdoor activity"
+      ],
+      "answer": 0,
+      "explanation": "Silence during a verdict implies anticipation or tension."
+    },
+    {
+      "id": "184-8",
+      "chapter": "Writing",
+      "question": "Which is the most suitable salutation for a formal letter to an editor?",
+      "options": [
+        "Hey!",
+        "Dear friend",
+        "Sir/Madam",
+        "Hi there"
+      ],
+      "answer": 2,
+      "explanation": "Sir/Madam is a conventional formal salutation."
+    },
+    {
+      "id": "184-9",
+      "chapter": "Writing",
+      "question": "What should an analytical paragraph about a chart primarily do?",
+      "options": [
+        "Invent details",
+        "Summarise key trends accurately",
+        "Tell a fictional story",
+        "List unrelated opinions"
+      ],
+      "answer": 1,
+      "explanation": "An analytical paragraph interprets and compares the supplied data."
+    },
+    {
+      "id": "184-10",
+      "chapter": "Literary Devices",
+      "question": "“The stars danced in the sky” is an example of:",
+      "options": [
+        "Personification",
+        "Hyperbole only",
+        "Alliteration",
+        "Irony"
+      ],
+      "answer": 0,
+      "explanation": "Stars are given the human action of dancing."
+    },
+    {
+      "id": "184-11",
+      "chapter": "Grammar",
+      "question": "Which sentence uses the passive voice?",
+      "options": [
+        "The student wrote the essay.",
+        "The essay was written by the student.",
+        "The student writes.",
+        "The student is writing."
+      ],
+      "answer": 1,
+      "explanation": "The subject receives the action in the passive voice."
+    },
+    {
+      "id": "184-12",
+      "chapter": "Literary Devices",
+      "question": "“Her smile was as bright as sunshine” uses:",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Onomatopoeia",
+        "Pun"
+      ],
+      "answer": 1,
+      "explanation": "A simile compares using as or like."
+    }
+  ],
+  "087": [
+    {
+      "id": "087-1",
+      "chapter": "History",
+      "question": "The Salt March challenged which colonial law?",
+      "options": [
+        "Salt tax and monopoly",
+        "Forest conservation only",
+        "Railway fares",
+        "Currency exchange"
+      ],
+      "answer": 0,
+      "explanation": "The march opposed British control and taxation of salt."
+    },
+    {
+      "id": "087-2",
+      "chapter": "History",
+      "question": "Who was associated with the unification of Germany?",
+      "options": [
+        "Giuseppe Mazzini",
+        "Otto von Bismarck",
+        "Napoleon III",
+        "Garibaldi"
+      ],
+      "answer": 1,
+      "explanation": "Bismarck led the Prussian-led unification process."
+    },
+    {
+      "id": "087-3",
+      "chapter": "History",
+      "question": "Which invention accelerated the spread of printed books in Europe?",
+      "options": [
+        "Steam turbine",
+        "Telegraph",
+        "Printing press",
+        "Telephone"
+      ],
+      "answer": 2,
+      "explanation": "Movable-type printing expanded book production."
+    },
+    {
+      "id": "087-4",
+      "chapter": "Geography",
+      "question": "Which soil is well suited for cotton cultivation?",
+      "options": [
+        "Black soil",
+        "Mountain soil",
+        "Laterite only",
+        "Desert sand"
+      ],
+      "answer": 0,
+      "explanation": "Black soil retains moisture and suits cotton."
+    },
+    {
+      "id": "087-5",
+      "chapter": "Geography",
+      "question": "Which resource is renewable?",
+      "options": [
+        "Coal",
+        "Petroleum",
+        "Solar energy",
+        "Natural gas"
+      ],
+      "answer": 2,
+      "explanation": "Solar energy is replenished naturally."
+    },
+    {
+      "id": "087-6",
+      "chapter": "Geography",
+      "question": "Which method helps conserve soil on slopes?",
+      "options": [
+        "Overgrazing",
+        "Contour ploughing",
+        "Deforestation",
+        "Mining"
+      ],
+      "answer": 1,
+      "explanation": "Contour ploughing slows water runoff."
+    },
+    {
+      "id": "087-7",
+      "chapter": "Political Science",
+      "question": "Federalism divides power between:",
+      "options": [
+        "Only courts",
+        "Different levels of government",
+        "Only political parties",
+        "Private companies"
+      ],
+      "answer": 1,
+      "explanation": "Federal systems distribute authority across levels."
+    },
+    {
+      "id": "087-8",
+      "chapter": "Political Science",
+      "question": "A coalition government is formed when:",
+      "options": [
+        "Several parties cooperate to govern",
+        "All elections are cancelled",
+        "Courts appoint every minister",
+        "No parties exist"
+      ],
+      "answer": 0,
+      "explanation": "Parties join to form a governing majority."
+    },
+    {
+      "id": "087-9",
+      "chapter": "Political Science",
+      "question": "Which feature is central to democracy?",
+      "options": [
+        "Hereditary rule",
+        "Free and fair elections",
+        "No public debate",
+        "Permanent single leader"
+      ],
+      "answer": 1,
+      "explanation": "Citizens choose representatives through free and fair elections."
+    },
+    {
+      "id": "087-10",
+      "chapter": "Economics",
+      "question": "Which sector includes farming?",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "answer": 0,
+      "explanation": "Farming directly uses natural resources."
+    },
+    {
+      "id": "087-11",
+      "chapter": "Economics",
+      "question": "Which institution typically issues Indian currency notes?",
+      "options": [
+        "Municipal corporation",
+        "Reserve Bank of India",
+        "School board",
+        "Stock exchange"
+      ],
+      "answer": 1,
+      "explanation": "The RBI issues banknotes, except the one-rupee note issued by the government."
+    },
+    {
+      "id": "087-12",
+      "chapter": "Economics",
+      "question": "A country’s per capita income is calculated by:",
+      "options": [
+        "Population ÷ income",
+        "Total income ÷ population",
+        "Exports ÷ area",
+        "Income × population"
+      ],
+      "answer": 1,
+      "explanation": "Per capita income is average income per person."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "2022-041",
+    "year": 2022,
+    "subject": "Mathematics Standard",
+    "code": "041",
+    "exam_type": "Main examination \u00b7 Term 2",
+    "marks": 40,
+    "duration_minutes": 120,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/Math_S.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/Math_S.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/Mathematic_Standard.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/Mathematic_Standard.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2022-086",
+    "year": 2022,
+    "subject": "Science",
+    "code": "086",
+    "exam_type": "Main examination \u00b7 Term 2",
+    "marks": 40,
+    "duration_minutes": 120,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/Scince.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/Scince.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2022-184",
+    "year": 2022,
+    "subject": "English Language & Literature",
+    "code": "184",
+    "exam_type": "Main examination \u00b7 Term 2",
+    "marks": 40,
+    "duration_minutes": 120,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/English_&_Lit.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/English_&_Lit.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/English_Language_&_Literature.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/English_Language_&_Literature.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2022-087",
+    "year": 2022,
+    "subject": "Social Science",
+    "code": "087",
+    "exam_type": "Main examination \u00b7 Term 2",
+    "marks": 40,
+    "duration_minutes": 120,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/SST.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2022/X/SST.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/social_science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2022/X/social_science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2023-041",
+    "year": 2023,
+    "subject": "Mathematics Standard",
+    "code": "041",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/MATHEMATICS_STANDARD.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/MATHEMATICS_STANDARD.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Maths_Standard.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Maths_Standard.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2023-086",
+    "year": 2023,
+    "subject": "Science",
+    "code": "086",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/SCIENCE.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/SCIENCE.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Science_English_Medium.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Science_English_Medium.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2023-184",
+    "year": 2023,
+    "subject": "English Language & Literature",
+    "code": "184",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/English_Language_Literature.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/English_Language_Literature.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/English_Language_Lit.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/English_Language_Lit.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2023-087",
+    "year": 2023,
+    "subject": "Social Science",
+    "code": "087",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/SOCIAL_SCIENCE.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2023/X/SOCIAL_SCIENCE.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2023/X/Social_Science_English_Medium.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2024-041",
+    "year": 2024,
+    "subject": "Mathematics Standard",
+    "code": "041",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/MATHEMATICS_STANDARD.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/MATHEMATICS_STANDARD.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Mathematics_Standard.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Mathematics_Standard.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2024-086",
+    "year": 2024,
+    "subject": "Science",
+    "code": "086",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/SCIENCE.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/SCIENCE.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2024-184",
+    "year": 2024,
+    "subject": "English Language & Literature",
+    "code": "184",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/ENGLISH_L&L.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/ENGLISH_L&L.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/English_Language_Lit.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/English_Language_Lit.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2024-087",
+    "year": 2024,
+    "subject": "Social Science",
+    "code": "087",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/SOCIAL_SCIENCE.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2024/X/SOCIAL_SCIENCE.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Social_Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2024/X/Social_Science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2025-041",
+    "year": 2025,
+    "subject": "Mathematics Standard",
+    "code": "041",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/041_Mathematics_Standard.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/041_Mathematics_Standard.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Math.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Math.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2025-086",
+    "year": 2025,
+    "subject": "Science",
+    "code": "086",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/086_Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/086_Science.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2025-184",
+    "year": 2025,
+    "subject": "English Language & Literature",
+    "code": "184",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/184_English_Language_and_Literature.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/184_English_Language_and_Literature.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/English.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/English.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  },
+  {
+    "id": "2025-087",
+    "year": 2025,
+    "subject": "Social Science",
+    "code": "087",
+    "exam_type": "Main annual examination",
+    "marks": 80,
+    "duration_minutes": 180,
+    "paper_set": "Official subject bundle",
+    "question": {
+      "url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/087_Social_Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/question-paper/2025/X/087_Social_Science.zip"
+    },
+    "marking": {
+      "url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Social Science.zip",
+      "status": "Verified signature",
+      "format": "zip",
+      "source_url": "https://www.cbse.gov.in/CBSENew/Marking-Scheme/2025/X/Social Science.zip"
+    },
+    "solutions_availability": "Official marking scheme",
+    "verification_date": "2026-12-30",
+    "source_page": "https://www.cbse.gov.in/CBSENew/question-paper.html",
+    "marking_source_page": "https://www.cbse.gov.in/CBSENew/marking-scheme.html"
+  }
+]
